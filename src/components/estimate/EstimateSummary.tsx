@@ -69,7 +69,7 @@ export function EstimateSummary() {
 
   return (
     <div className="space-y-4">
-      <Card className="bg-maroon-700 text-cream">
+      <Card tone="maroon">
         <p className="text-sm font-semibold uppercase tracking-wide text-gold-200">
           {approval ? "Approved budget" : "Estimated total"}
         </p>
@@ -136,7 +136,7 @@ export function EstimateSummary() {
         </Button>
       </div>
 
-      <Card className="border-gold-300 bg-gold-100">
+      <Card tone="gold">
         {approval ? (
           <div className="space-y-3">
             <p className="text-base">This budget is locked. Expenses and insights are measured against it.</p>

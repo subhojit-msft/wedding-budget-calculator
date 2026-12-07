@@ -175,7 +175,7 @@ export function EstimateWizard() {
                 </Card>
               );
             })}
-            <Card className="bg-gold-100">
+            <Card tone="gold">
               <p className="flex justify-between text-lg font-semibold">
                 <span>Total catering</span>
                 <span className="text-maroon-700">{formatINR(estimate.byCategory.catering)}</span>

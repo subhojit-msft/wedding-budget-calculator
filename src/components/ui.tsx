@@ -1,17 +1,37 @@
 import type { ButtonHTMLAttributes, ReactNode } from "react";
 
-export function Card({ children, className = "" }: { children: ReactNode; className?: string }) {
+// Colour classes live in tones/variants rather than being overridden via className:
+// Tailwind orders utilities in its own stylesheet, so e.g. "bg-white bg-maroon-700" renders white.
+type CardTone = "default" | "maroon" | "gold" | "success";
+
+const cardTones: Record<CardTone, string> = {
+  default: "border-gold-200 bg-white text-ink",
+  maroon: "border-maroon-800 bg-maroon-700 text-cream",
+  gold: "border-gold-300 bg-gold-100 text-ink",
+  success: "border-emerald-300 bg-emerald-50 text-ink",
+};
+
+export function Card({
+  children,
+  className = "",
+  tone = "default",
+}: {
+  children: ReactNode;
+  className?: string;
+  tone?: CardTone;
+}) {
   return (
-    <section className={`rounded-2xl border border-gold-200 bg-white p-4 shadow-sm ${className}`}>
+    <section className={`rounded-2xl border p-4 shadow-sm ${cardTones[tone]} ${className}`}>
       {children}
     </section>
   );
 }
 
-type Variant = "primary" | "secondary" | "ghost" | "danger";
+type Variant = "primary" | "gold" | "secondary" | "ghost" | "danger";
 
 const variants: Record<Variant, string> = {
   primary: "bg-maroon-700 text-cream hover:bg-maroon-800 disabled:bg-maroon-700/40",
+  gold: "bg-gold-400 text-maroon-900 hover:bg-gold-300 disabled:opacity-40",
   secondary: "border-2 border-maroon-700 text-maroon-700 bg-white hover:bg-maroon-50 disabled:opacity-40",
   ghost: "text-maroon-700 hover:bg-maroon-50 disabled:opacity-40",
   danger: "border-2 border-red-700 text-red-700 bg-white hover:bg-red-50",

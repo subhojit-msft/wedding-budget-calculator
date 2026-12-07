@@ -112,7 +112,7 @@ export function InsightsView() {
           Flags {flags.length > 0 && <span className="text-ink/60">({flags.length})</span>}
         </h2>
         {flags.length === 0 && (
-          <Card className="border-emerald-300 bg-emerald-50">All categories are within budget and the typical range. 🎉</Card>
+          <Card tone="success">All categories are within budget and the typical range. 🎉</Card>
         )}
         {flags.map((f) => (
           <div key={f.title} className={`flex gap-3 rounded-2xl border p-4 ${flagStyle[f.kind].cls}`}>

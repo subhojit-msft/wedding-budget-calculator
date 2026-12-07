@@ -43,7 +43,7 @@ export function ExpensesView() {
 
   return (
     <div className="space-y-4">
-      <Card className="bg-maroon-700 text-cream">
+      <Card tone="maroon">
         <div className="flex items-center justify-between">
           <p className="text-sm font-semibold uppercase tracking-wide text-gold-200">
             {approval ? "Approved budget" : "Draft budget (not approved)"}

@@ -19,7 +19,7 @@ export default function LandingPage() {
         <li>✓ Compare with similar Delhi NCR weddings</li>
       </ul>
 
-      <Link href="/profile" className={buttonClass("primary", "mt-10 w-full max-w-xs bg-gold-400 text-lg text-maroon-900 hover:bg-gold-300")}>
+      <Link href="/profile" className={buttonClass("gold", "mt-10 w-full max-w-xs text-lg")}>
         Start planning
       </Link>
       <p className="mt-4 text-sm text-cream/70">For parents and the couple, together.</p>
