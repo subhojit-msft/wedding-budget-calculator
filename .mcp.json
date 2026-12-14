@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "supabase-wedding": {
+      "url": "https://mcp.supabase.com/mcp?project_ref=drygiltumbmmvzoloyzm&read_only=true&features=database,debugging,docs",
+      "type": "http"
+    }
+  }
+}
